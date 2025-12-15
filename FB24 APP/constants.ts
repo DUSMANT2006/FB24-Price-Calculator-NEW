@@ -1,0 +1,3 @@
+export const MRP_MARKUP_PERCENTAGE = 20;
+export const DEFAULT_COUPON_PERCENTAGE = 20;
+export const MAX_COUPON_PERCENTAGE = 50;

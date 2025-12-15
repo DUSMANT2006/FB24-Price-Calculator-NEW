@@ -1,0 +1,5 @@
+{
+  "name": "FB24 Price Calculator",
+  "description": "A smart pricing tool for FashionBeats24 sellers to calculate Selling Price, MRP, and Profit margins with built-in loss protection and AI insights.",
+  "requestFramePermissions": []
+}
